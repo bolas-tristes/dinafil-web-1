@@ -63,3 +63,26 @@
 .project{position:relative;isolation:isolate;overflow:hidden;background:rgba(18,34,35,.78)}.project-bg-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;filter:saturate(.72) contrast(1.05);opacity:.78}.project:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,20,21,.9),rgba(10,20,21,.52) 58%,rgba(10,20,21,.32));z-index:-1;pointer-events:none}.project-copy,.project-image{position:relative;z-index:1}.project-image video{display:none}.project-image img{mix-blend-mode:screen;opacity:.68}
 .fitting-showcase{position:relative;z-index:20;overflow:visible}.fitting-showcase:after{display:block;content:'';position:absolute;left:0;right:0;bottom:-1px;height:58px;background:linear-gradient(180deg,rgba(233,231,223,0),#212427);z-index:1;pointer-events:none}.fitting-showcase .fitting-popover{z-index:100}.catalog{position:relative;z-index:0}
 .fitting-showcase:after{z-index:0}.fitting-carousel{position:relative;z-index:10}.fitting-track{position:relative;z-index:10}.fitting-card:hover{z-index:9999!important}.fitting-showcase .fitting-popover{z-index:99999!important}
+.catalog-carousel-controls{position:relative;display:flex;align-items:center;gap:10px}.catalog-carousel-controls>button{flex:none;width:34px;height:34px;border:1px solid #73817f;background:#2a3435;color:#d9e7e2;border-radius:50%;font-size:1.1rem;line-height:1;cursor:pointer;z-index:12}.catalog-carousel-controls>button:hover{background:#9ed1c7;color:#1c292b}.catalog-carousel-controls .product-grid{flex:1;min-width:0;scrollbar-width:none;-ms-overflow-style:none;display:flex!important;overflow:hidden!important;animation:resource-marquee 46s linear infinite!important;transform:none}.catalog-carousel-controls .product-grid::-webkit-scrollbar{display:none}.catalog-carousel-controls:hover .product-grid{animation-play-state:paused!important}@media(max-width:650px){.catalog-carousel-controls>button{width:30px;height:30px}.catalog-carousel-controls .product-grid{overflow:hidden!important}}
+.catalog-carousel-controls{display:block}.catalog-carousel-controls>button{position:absolute;top:50%;transform:translateY(-50%);z-index:20}.catalog-carousel-controls>button:first-child{left:-18px}.catalog-carousel-controls>button:last-child{right:-18px}.catalog-carousel-controls .product-grid{width:100%;display:flex!important}@media(max-width:650px){.catalog-carousel-controls>button:first-child{left:-8px}.catalog-carousel-controls>button:last-child{right:-8px}}
+.catalog-carousel-controls{overflow:hidden}.catalog-carousel-controls .product-grid{width:100%!important;overflow-x:auto!important;overflow-y:hidden!important;animation:none!important;transform:none!important;scrollbar-width:none;-ms-overflow-style:none}.catalog-carousel-controls .product-grid::-webkit-scrollbar{display:none}.catalog-carousel-controls>button:first-child{left:8px}.catalog-carousel-controls>button:last-child{right:8px}
+.contact{position:relative;isolation:isolate;overflow:hidden;color:#fff;background:rgba(20,31,32,.78) url('/assets/avatar-frente.png') center/cover no-repeat}
+.contact:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,23,25,.82),rgba(11,23,25,.5) 58%,rgba(11,23,25,.28));z-index:-1;pointer-events:none}
+.contact-intro,.contact form{position:relative;z-index:1}
+.contact-intro>p:not(.micro){color:rgba(255,255,255,.78)}
+.contact .micro{color:rgba(255,255,255,.68)}
+.catalog-carousel-controls{overflow:hidden}.catalog-carousel-controls .product-grid{width:max-content!important;max-width:none!important;overflow:visible!important;animation:none!important;transform:translate3d(0,0,0);display:flex!important}.catalog-carousel-controls .product-grid::-webkit-scrollbar{display:none}
+.contact{background-color:transparent;background-position:center 18%;}
+.contact:before{display:none;}
+.contact{background-position:center top;color:#25282a;}
+.contact h2,.contact h2 em{color:#25282a;}
+.contact .micro{color:#555b59;}
+.contact-intro>p:not(.micro){color:#4f5553;}
+.contact form{color:#25282a;}
+.contact label{color:#555b59;}
+.contact input,.contact select,.contact textarea{color:#25282a;}
+.contact .sent p{color:#555b59;}
+.contact,.contact *,.contact input::placeholder,.contact textarea::placeholder{color:#000;}
+.catalog-carousel-controls .product{flex:0 0 210px!important;width:210px!important;min-width:210px!important}
+.catalog-carousel-controls .product-grid{transform:var(--catalog-transform,none)!important}
+.catalog-carousel-controls .product{display:block!important}
